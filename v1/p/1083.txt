@@ -152,7 +152,7 @@ PB14478501落葉日記（三場）岸田 国士55一
 01アンリエツトの声　　まあ。そんなにひどくしちや、傷がついてよ……。あたしに貸して……（間）大丈夫よ……見てらつしやい。
 01老婦人　　（音読する）Car j'estimais que le plus grand péché d'une femme est de ńêtre pas belle.
 01アンリエツトの声　どうするの。樹へ登るの……。あぶないわよ。
-01老婦人　　（一寸、耳を聳てる。が、すぐに）Je remarquais que dans le monde, beaucoup de jeunes gen〓 qui ne me valaient pa〓 plaisaient et réussissaient mieux que moi.
+01老婦人　　（一寸、耳を聳てる。が、すぐに）Je remarquais que dans le monde, beaucoup de jeunes genş qui ne me valaient paş plaisaient et réussissaient mieux que moi.
 01アンリエツトの声　　その枝に、いつぱい赤いのが生つてるぢやないの。ええ、その、あなたが乗つてらつしやる枝……。
 01老婦人　　J'ai toujours cru que la seule chose raisonnable est de chercher le plaisir.
 01アンリエツトの声　　（一段声を張り上げて）あら、お祖母さま、あのねえ、収兄さまがね、柿の樹の高い処へ登りました。
@@ -161,9 +161,9 @@ PB14478501落葉日記（三場）岸田 国士55一
 01
 55長い沈黙。
 55
-01老婦人　　Ils étaient jaloux, haineux, ambitieux. Jétais indulgent et paisible; j'ignorais 〓ambition.
+01老婦人　　Ils étaient jaloux, haineux, ambitieux. Jétais indulgent et paisible; j'ignorais ĺambition.
 01アンリエツトの声　　あら、いいの、そんな無茶なことをして……。
-01老婦人　　Il ya de ces passions violentes qui font les grands hommes et dont je ńavais pas 〓étoffe.
+01老婦人　　Il ya de ces passions violentes qui font les grands hommes et dont je ńavais pas ĺétoffe.
 01アンリエツトの声　　お祖母さま、収兄さまがね、柿を皮ごとたべますよ……。よろしいんですか。ずるいわ、そんな……。
 01老婦人　　（だんだん、落ちつかぬ様子を示しだす。目を書物から放し、時々、声のする方を見る）
 01アンリエツトの声　　お祖母さま。
@@ -173,7 +173,7 @@ PB14478501落葉日記（三場）岸田 国士55一
 01アンリエツト　　（笑ひながら去る）
 01老婦人　　（しばらく黙読を続けてゐる）
 01アンリエツトの声　収兄さま、早く採つて頂戴よ、暗くなつてよ。（間）いやね、もう少し左、左よ、左だつたら……。それや、右ぢやないの……。そこよ、手がさはつてるのにわからないの、それ、それ、ええ、それよ。
-01老婦人　　（再び音読を始める）Mais ce dont je　〓aperçus après une longue observation, 〓est que le désir embellit les objets sur lesquels il pose ses ailes de feu, que sa satisfaction, décevante le plus souven〓 est la ruine de 〓illusion, seul vrai bien des hommes.
+01老婦人　　（再び音読を始める）Mais ce dont je　ḿaperçus après une longue observation, ćest que le désir embellit les objets sur lesquels il pose ses ailes de feu, que sa satisfaction, décevante le plus souvenţ est la ruine de ĺillusion, seul vrai bien des hommes.
 01アンリエツトの声　　もういいわ、それくらゐで……。ほんとに、いいのよ、もう沢山……。（声がふるへる）もうよして頂戴……、そんなに上は、あぶなくつてよ、ねえ、収兄さま、もういいつて云ふのに……（泣声になる。急に、高い声で）お祖母さま、収兄さまが、云ふことを聴きません。ずんずん高い処へ登つて行くんですよ……細い枝のところへ……。
 01老婦人　　（びくつとする）収、もういい加減にしないかい。
 01
